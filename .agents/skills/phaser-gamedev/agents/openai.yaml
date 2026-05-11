@@ -1,0 +1,7 @@
+interface:
+  display_name: "Phaser 3 Platformer Dev"
+  short_description: "Gameplay runtime for Phaser 3 platformers"
+  default_prompt: "Use $phaser-gamedev to implement or evolve the gameplay runtime for this Phaser 3 platformer project."
+
+policy:
+  allow_implicit_invocation: true
